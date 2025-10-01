@@ -1,0 +1,58 @@
+* {
+    background-color:slategray;
+    text-align: center;
+}
+
+
+body {
+    border: 10px solid lightslategray;
+}
+
+
+h1,h2,h3 {
+    text-align: center;
+    color: white;
+}
+
+
+.firstp {
+    text-align: center;
+    color: white;
+}
+
+
+#navbar-light {
+    text-align: center;
+    padding: 10px;
+    color: white;
+   
+}
+
+article {
+float: left;
+position: relative;
+left: 150px;
+top: 50px;
+border: 10px solid lightslategray;
+}
+
+
+aside {
+float: left;
+position: relative;
+left: 350px;
+top: 50px;
+border: 10px solid lightslategray;
+}
+
+
+footer {
+    position:fixed;
+    top: 825px;
+    left: 900px;
+    border-width: fill;
+    border-color: black;
+    border: 10px;
+
+
+}
